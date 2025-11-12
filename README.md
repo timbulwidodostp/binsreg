@@ -1,6 +1,8 @@
 # binsreg
 Data-Driven Binscatter Least Squares Regression with Robust Inference Procedures and Plots Use binsreg With (In) R Software
 
+https://www.youtube.com/watch?v=kj9j9JhPO5I
+
 Olah Data Semarang
 
 WA : +6285227746673 (085227746673)
